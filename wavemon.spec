@@ -1,11 +1,11 @@
 Summary: Wireless network devices monitoring application
 Name: wavemon
 Version: 0.9.7
-Release: 1
+Release: 2
 Source0: https://github.com/uoaerg/wavemon/archive/v%{version}/%{name}-%{version}.tar.gz
 License: GPLv2+
 Group: System/Kernel and hardware
-Url: https://eden-feed.erg.abdn.ac.uk/wavemon/
+Url: https://github.com/uoaerg/wavemon
 
 BuildRequires:	autoconf
 BuildRequires:	automake
